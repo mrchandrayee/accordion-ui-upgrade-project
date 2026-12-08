@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accordion UI Upgrade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="heading">
+      <h1>ACCORDION UI UPGRADE</h1>
+      <p>HTML | CSS | JS</p>
+    </header>
+
+    <section class="demo-section">
+      <h2>Basic Accordion</h2>
+      <div class="basic-list" id="basic-accordion">
+        <article class="basic-item">
+          <button class="basic-trigger" type="button" aria-expanded="false">
+            <span>Return Policy</span><i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="basic-panel" aria-hidden="true">
+            <p>Returns accepted within 30 days in original condition.</p>
+          </div>
+        </article>
+        <article class="basic-item">
+          <button class="basic-trigger" type="button" aria-expanded="false">
+            <span>Shipping Time</span><i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="basic-panel" aria-hidden="true">
+            <p>Delivery within 3–5 business days.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="follow">Follow For More UI Inspiration</div>
+
+    <section class="demo-section premium-section">
+      <h2>Premium Accordion</h2>
+      <div class="premium-list" id="premium-accordion">
+        <article class="premium-item">
+          <button class="premium-trigger" type="button" aria-expanded="false">
+            <span class="premium-icon"><i class="fa-solid fa-shield-halved"></i></span>
+            <span class="premium-title">Return Policy</span>
+            <span class="premium-toggle"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="premium-body" aria-hidden="true">
+            <div class="premium-body-inner">
+              <p>Returns accepted within 30 days in original condition.</p>
+            </div>
+          </div>
+        </article>
+        <article class="premium-item">
+          <button class="premium-trigger" type="button" aria-expanded="false">
+            <span class="premium-icon"><i class="fa-solid fa-truck-fast"></i></span>
+            <span class="premium-title">Shipping Time</span>
+            <span class="premium-toggle"><i class="fa-solid fa-plus"></i></span>
+          </button>
+          <div class="premium-body" aria-hidden="true">
+            <div class="premium-body-inner">
+              <p>Delivery within 3–5 business days.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
